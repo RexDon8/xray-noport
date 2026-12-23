@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+<rect width="1280" height="360" fill="#0b1220"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<text x="640" y="55" font-size="36" font-weight="700" fill="#ffffff">How it works</text>
+<g font-size="24" fill="#ffffff">
+<rect x="40" y="130" width="200" height="110" rx="16" fill="#1e293b"/><text x="140" y="175">Phone</text><text x="140" y="210" font-size="20" fill="#9fc7ee">NekoBox / v2rayNG</text>
+<rect x="320" y="130" width="200" height="110" rx="16" fill="#7c2d12"/><text x="420" y="175">Cloudflare</text><text x="420" y="210" font-size="20" fill="#fed7aa">Edge + Tunnel</text>
+<rect x="600" y="130" width="200" height="110" rx="16" fill="#14532d"/><text x="700" y="175">Your VPS</text><text x="700" y="210" font-size="20" fill="#bbf7d0">Nginx + Xray</text>
+<rect x="880" y="130" width="200" height="110" rx="16" fill="#1e3a5f"/><text x="980" y="175">Internet</text><text x="980" y="210" font-size="20" fill="#bfdbfe">Exit via VPS IP</text>
+</g>
+<g stroke="#38bdf8" stroke-width="5" fill="none"><path d="M245 185 H310"/><path d="M525 185 H590"/><path d="M805 185 H870"/></g>
+<g fill="#38bdf8"><path d="M310 185 l-16 -9 v18 z"/><path d="M590 185 l-16 -9 v18 z"/><path d="M870 185 l-16 -9 v18 z"/></g>
+<text x="640" y="305" font-size="22" fill="#cbd5e1">Address can change to another Cloudflare IP. SNI and WS Host stay your domain.</text>
+</g>
+</svg>

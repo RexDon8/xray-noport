@@ -1,0 +1,9 @@
+# Copy to /root/.cloudflared/config.yml and fill in your tunnel id,
+# credentials file (created by `cloudflared tunnel create`), and domain.
+tunnel: __TUNNEL_ID__
+credentials-file: /root/.cloudflared/__TUNNEL_ID__.json
+loglevel: warn
+ingress:
+  - hostname: __DOMAIN__
+    service: http://127.0.0.1:80
+  - service: http_status:404

@@ -1,0 +1,8 @@
+*.txt
+*.json
+!templates/xray-config.json
+*.pem
+*.key
+credentials*
+xray-links*
+.env
