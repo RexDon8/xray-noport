@@ -103,7 +103,7 @@ SSH is built in.
 ### Copying this project to the VPS
 
 Easiest way, no file transfer tool needed. On the VPS, download the
-project from GitHub (replace with the real repo address):
+project from GitHub:
 
 ```
 apt-get update && apt-get install -y git
