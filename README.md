@@ -107,7 +107,7 @@ project from GitHub (replace with the real repo address):
 
 ```
 apt-get update && apt-get install -y git
-git clone https://github.com/YOURNAME/xray-noport.git
+git clone https://github.com/RexDon8/xray-noport.git
 cd xray-noport
 ```
 
@@ -116,7 +116,7 @@ Other ways:
 - **From Windows PowerShell, Linux, macOS, or Termux** (run this on
   your own device, not on the VPS):
   ```
-  scp -P YOUR_SSH_PORT -r xray-noport-public root@YOUR_VPS_IP:/root/
+  scp -P YOUR_SSH_PORT -r xray-noport root@YOUR_VPS_IP:/root/
   ```
   Note the capital `-P` for scp. Small `-p` is for ssh.
 - **WinSCP on Windows**: graphical file manager. New session, file
